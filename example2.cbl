@@ -1,0 +1,11 @@
+           IDENTIFICATION DIVISION.
+           PROGRAM-ID. EXAMPLE-TWO.
+           DATA DIVISION.
+           WORKING-STORAGE SECTION.
+           01 MYUNM PIC 9(4) VALUE 1000.
+           01 MYSTR PIC X(4) VALUE "ABCD".
+           PROCEDURE DIVISION.
+           DISPLAY MYSTR.
+           DISPLAY MYUNM.
+           EXIT.
+
